@@ -1,11 +1,10 @@
 # FillProof
 
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-withinwork-fillproof-cf52bc77/badge.svg)](https://www.tensorblock.co/mcp/servers/github-withinwork-fillproof-cf52bc77)
-
 **Black-box look-ahead oracle & execution-physics forensic auditor for quantitative backtests.**
 
 [![PyPI](https://img.shields.io/pypi/v/fillproof.svg?color=blue)](https://pypi.org/project/fillproof/)
 [![CI](https://github.com/withinwork/fillproof/actions/workflows/ci.yml/badge.svg)](https://github.com/withinwork/fillproof/actions/workflows/ci.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-withinwork-fillproof-cf52bc77/badge.svg)](https://www.tensorblock.co/mcp/servers/github-withinwork-fillproof-cf52bc77)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](pyproject.toml)
 [![Zero Heavy Deps](https://img.shields.io/badge/deps-numpy%20%2B%20pandas-green.svg)](pyproject.toml)
